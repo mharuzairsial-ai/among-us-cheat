@@ -1,0 +1,127 @@
+[
+  {
+    "id": "status",
+    "q": "¿Qué incluye Among Us Cheats?",
+    "a": "Las funciones indicadas son Player, Vent, Task, Body y una superposición protegida frente a la captura. Cloud DMA es obligatorio. Confirma los controles y la versión del juego antes de comprar."
+  },
+  {
+    "id": "after-buy",
+    "q": "¿Qué ocurre después de comprar?",
+    "a": "Sigue las instrucciones de entrega e instalación de tu pedido externo. Prepara Cloud DMA y los ajustes de Windows requeridos antes de instalar. Usa la página de soporte si tienes dudas."
+  },
+  {
+    "id": "ban-risk",
+    "q": "¿La superposición evita sanciones en la cuenta?",
+    "a": "La protección de la superposición se refiere a la captura de imagen. No garantiza protección frente a sanciones ni compatibilidad futura. Consulta las reglas del juego y la documentación actual."
+  },
+  {
+    "id": "platforms",
+    "q": "¿Qué plataformas son compatibles?",
+    "a": "Windows 10 y Windows 11 son compatibles. No se ha confirmado compatibilidad con móviles, consolas, macOS o Linux para este producto."
+  },
+  {
+    "id": "license-move",
+    "q": "¿Cloud DMA es obligatorio?",
+    "a": "Sí. Cloud DMA es necesario para el producto principal de Among Us. Revisa su página, sus dependencias y las compras necesarias antes de pedirlo."
+  },
+  {
+    "id": "products-page",
+    "q": "¿Dónde están los productos y las utilidades?",
+    "a": "La <a href=\"/products/\">página de productos</a> incluye Among Us Cheats, HWID Spoofer, Cloud DMA y Skin Changer. Cada producto tiene sus funciones, requisitos y enlace de compra."
+  },
+  {
+    "id": "what-is-esp",
+    "q": "¿Qué son Player, Vent, Task y Body?",
+    "a": "Son los cuatro grupos de funciones del resumen del producto. Consulta los controles exactos en la documentación actual. Los nombres no confirman revelación de roles, teletransporte ni tareas automáticas."
+  },
+  {
+    "id": "stream-proof",
+    "q": "¿Cómo compruebo la superposición para emisiones?",
+    "a": "Haz una grabación local corta con el método de captura y la escena que vas a emitir. Revisa el archivo guardado y repite la prueba tras cambiar el software de captura o la pantalla."
+  },
+  {
+    "id": "security-settings",
+    "q": "¿Qué ajustes de seguridad deben estar activos?",
+    "a": "HVCI, Aislamiento del núcleo, TPM y Arranque seguro deben estar activados. Son requisitos de esta herramienta, no una afirmación sobre los requisitos del juego base."
+  },
+  {
+    "id": "windows-versions",
+    "q": "¿Funciona en Windows 10 y Windows 11?",
+    "a": "Los dos sistemas operativos están indicados como compatibles. Confirma tu edición de Windows, la versión del juego y los requisitos independientes de Cloud DMA antes de instalar."
+  },
+  {
+    "id": "build-status",
+    "q": "¿Se admiten todas las versiones del juego?",
+    "a": "No se ha facilitado una lista de ediciones o versiones concretas. Confirma tu versión actual de Among Us con soporte, especialmente después de una actualización."
+  },
+  {
+    "id": "elite-slots",
+    "q": "¿Dónde están los precios y las opciones de acceso?",
+    "a": "Las opciones disponibles, los precios y las condiciones de licencia aparecen en el pago externo. Revísalos antes de pagar. La web no incluye un selector de duración."
+  },
+  {
+    "id": "who-cheats",
+    "q": "¿A quién va dirigido el producto principal?",
+    "a": "A usuarios de Windows que buscan las funciones Player, Vent, Task y Body y la superposición protegida de Among Us, con Cloud DMA preparado como dependencia obligatoria."
+  },
+  {
+    "id": "vac-update",
+    "q": "¿Qué hago después de una actualización de Among Us?",
+    "a": "Confirma la compatibilidad actual y consulta las instrucciones de instalación antes de iniciar. Si la versión o el comportamiento no coincide con la guía, detente y pregunta a soporte."
+  },
+  {
+    "id": "discord-help",
+    "q": "¿Cómo consigo ayuda para instalar?",
+    "a": "Usa la <a href=\"/support/\">página de soporte</a>. Incluye tu número de pedido, versión de Windows, versión de Among Us y el error o paso exacto que falló."
+  },
+  {
+    "id": "blog-vs-cheats",
+    "q": "¿Las guías sustituyen la documentación actual?",
+    "a": "Las guías explican las funciones y la preparación. Consulta la página actual del producto, las condiciones de compra y las instrucciones de instalación de la versión que quieres adquirir."
+  },
+  {
+    "id": "blog-setup",
+    "q": "¿Dónde enlazan las guías para comprar?",
+    "a": "Las guías enlazan al <a href=\"/cheats/\">producto de Among Us</a> y a las utilidades relacionadas. Los botones de compra abren el pago externo configurado."
+  },
+  {
+    "id": "utility-coverage",
+    "q": "¿Las tres utilidades son compatibles con Among Us?",
+    "a": "El producto principal necesita Cloud DMA. No se ha confirmado compatibilidad de HWID Spoofer y Skin Changer con Among Us. Consulta el producto y el juego exactos con soporte antes de comprar."
+  },
+  {
+    "id": "cloud-dma-what",
+    "q": "¿Qué instala Cloud DMA?",
+    "a": "El instalador prepara el entorno virtual en tu PC y activa el servicio mediante una conexión cifrada."
+  },
+  {
+    "id": "cloud-dma-requires",
+    "q": "¿Qué otras compras necesito?",
+    "a": "Cloud DMA puede requerir GREENWARD, Static Server y AWS como compras separadas. Consulta los requisitos y el precio vigente al pagar."
+  },
+  {
+    "id": "cloud-dma-license",
+    "q": "¿Cuánto cuesta la licencia de Cloud DMA?",
+    "a": "Las opciones, condiciones de acceso y precios actuales aparecen al pagar."
+  },
+  {
+    "id": "skin-visible",
+    "q": "¿Skin Changer añade cosméticos a mi inventario?",
+    "a": "No. <a href=\"/skin-changer/\">Skin Changer</a> dibuja el cosmético solo en su cliente. El inventario sigue vacío. Un intercambio sigue siendo imposible. No se espera que otros jugadores vean el acabado."
+  },
+  {
+    "id": "skin-games",
+    "q": "¿Qué juegos enumera Skin Changer?",
+    "a": "Los juegos principales aparecen en la página del producto. Un parche puede retirar ese soporte. Escriba a soporte e indique su título antes del pago."
+  },
+  {
+    "id": "utility-requirements",
+    "q": "¿Qué configuración de Windows necesitan las utilidades?",
+    "a": "Windows 10 u 11. HVCI y Core Isolation activados. TPM y Secure Boot activados, en Seguridad de Windows y en firmware. HWID Spoofer también requiere derechos de administrador. Cada página de utilidad enumera el resto."
+  },
+  {
+    "id": "hwid-when",
+    "q": "¿Cuándo conviene abrir HWID Spoofer?",
+    "a": "<a href=\"/hwid-spoofer/\">HWID Spoofer</a> es para una marca de ID de hardware: otros PC aceptan el inicio de sesión y este lo rechaza. Se actualizan los números de serie del disco. También direcciones MAC, ID de GPU y valores relacionados. Incluye un limpiador. Una cuenta que sigue sancionada no se borra."
+  }
+]

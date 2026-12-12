@@ -1,0 +1,363 @@
+{
+  "sharedGoodToKnow": "Cloud DMA es obligatorio. Mantén HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados y confirma la versión del juego antes de instalar.",
+  "sharedLimitations": "El software de terceros puede dejar de funcionar tras una actualización y dar lugar a sanciones. La compatibilidad puede cambiar; confirma las instrucciones actuales antes de usarlo.",
+  "acquisitionSteps": [
+    {
+      "num": "01",
+      "title": "Comprueba Windows",
+      "desc": "Usa Windows 10 u 11 y mantén HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados."
+    },
+    {
+      "num": "02",
+      "title": "Revisa Cloud DMA",
+      "desc": "Es obligatorio. Consulta sus requisitos y las dependencias separadas."
+    },
+    {
+      "num": "03",
+      "title": "Consulta las opciones de compra",
+      "desc": "El pago externo muestra las opciones actuales y las condiciones del pedido."
+    },
+    {
+      "num": "04",
+      "title": "Sigue la instalación",
+      "desc": "Usa la guía del pedido. Confirma la versión del juego y comprueba la captura antes de una sesión."
+    }
+  ],
+  "systemRequirements": [
+    "Windows 10 o Windows 11.",
+    "HVCI debe estar activado.",
+    "Aislamiento del núcleo debe estar activado.",
+    "TPM debe estar activado en el firmware.",
+    "Arranque seguro debe estar activado en el firmware.",
+    "Cloud DMA es obligatorio. Revisa sus dependencias separadas."
+  ],
+  "gallery": [
+    {
+      "alt": "Ilustración promocional de Among Us con un menú morado y recuadros de colores alrededor de tripulantes.",
+      "caption": "Ilustración promocional de jugadores",
+      "captionDesc": "Ilustración promocional facilitada por el propietario; los controles dibujados no son una captura verificada del producto."
+    },
+    {
+      "alt": "Ilustración promocional de Among Us con tripulantes rojo y azul y una etiqueta de cambiaformas detectado.",
+      "caption": "Ilustración promocional de cambiaformas",
+      "captionDesc": "Ilustración promocional facilitada por el propietario; los controles dibujados no son una captura verificada del producto."
+    },
+    {
+      "alt": "Ilustración promocional de Among Us con tripulantes rojo, azul, amarillo y morado y una etiqueta de impostor.",
+      "caption": "Ilustración promocional de impostor",
+      "captionDesc": "Ilustración promocional facilitada por el propietario; los controles dibujados no son una captura verificada del producto."
+    }
+  ],
+  "tiers": {
+    "elite": {
+      "about": [
+        {
+          "type": "p",
+          "text": "Las categorías siguen los elementos centrales de Among Us: jugadores, conductos, tareas y cuerpos. Los nombres Player, Vent, Task y Body no confirman acciones concretas como revelar roles, teletransportarse o completar tareas automáticamente. Consulta los controles que necesitas antes de comprar."
+        },
+        {
+          "type": "h2",
+          "text": "Superposición y comprobación de captura"
+        },
+        {
+          "type": "p",
+          "text": "Se incluye una superposición protegida frente a la captura. Haz una grabación local con la escena y el método que vas a usar. Revisa el archivo guardado, además de la vista previa. Repite la prueba cuando cambies el software de captura o la pantalla."
+        }
+      ],
+      "body": [
+        {
+          "type": "h2",
+          "text": "Prepara Windows con los ajustes necesarios"
+        },
+        {
+          "type": "p",
+          "text": "Usa Windows 10 u 11. Mantén HVCI y Aislamiento del núcleo activados en Seguridad de Windows, con TPM y Arranque seguro en el firmware. Son requisitos de esta herramienta y no una afirmación sobre el juego base. Sigue la secuencia de la guía actual para tu equipo."
+        },
+        {
+          "type": "h2",
+          "text": "Cloud DMA forma parte de la instalación"
+        },
+        {
+          "type": "p",
+          "text": "Among Us Cheats necesita Cloud DMA. Su página explica Windows, Hyper-V, conectividad y las compras separadas de GREENWARD, Static Server y AWS. Confirma todo el entorno antes de comprar; la licencia principal no implica que todas las dependencias estén incluidas."
+        },
+        {
+          "type": "h2",
+          "text": "Compra e instalación"
+        },
+        {
+          "type": "p",
+          "text": "El botón de compra abre el pago externo con las opciones, precios y condiciones actuales. Sigue las instrucciones de tu pedido. Para recibir ayuda, indica tu versión de Windows, la versión del juego y el error exacto."
+        },
+        {
+          "type": "h2",
+          "text": "Compatibilidad después de cambios"
+        },
+        {
+          "type": "p",
+          "text": "La lista de funciones no garantiza compatibilidad con todas las ediciones, versiones o actualizaciones futuras. Confirma tu versión de Among Us antes de instalar. La superposición protegida no garantiza protección frente a sanciones."
+        }
+      ],
+      "overview": {
+        "title": "Funciones de Among Us para tu equipo Windows",
+        "paragraphs": [
+          "Among Us gira en torno a la tripulación, los impostores, las tareas, los conductos y las reuniones tras un informe. Este producto indica cuatro grupos: Player, Vent, Task y Body. También incluye una superposición protegida frente a la captura. Consulta los controles exactos de cada grupo en la documentación actual.",
+          "Windows 10 y Windows 11 son compatibles. Cloud DMA es obligatorio y HVCI, Aislamiento del núcleo, TPM y Arranque seguro deben estar activados. Comprueba el entorno completo antes de comprar para preparar el juego, el producto principal y su dependencia."
+        ]
+      },
+      "goodToKnow": "Cloud DMA es obligatorio. Mantén HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados y confirma la versión del juego antes de instalar.",
+      "limitations": "El software de terceros puede dejar de funcionar tras una actualización y dar lugar a sanciones. La compatibilidad puede cambiar; confirma las instrucciones actuales antes de usarlo.",
+      "acquisitionTitle": "Cómo obtener Among Us Cheats",
+      "fullFeatures": [
+        "Player",
+        "Vent",
+        "Task",
+        "Body",
+        "Superposición protegida",
+        "Cloud DMA obligatorio"
+      ]
+    }
+  },
+  "utilities": {
+    "hwid-spoofer": {
+      "body": [
+        {
+          "type": "h2",
+          "text": "Marcas que permanecen en la máquina"
+        },
+        {
+          "type": "p",
+          "text": "Una marca de hardware sigue al PC. Cambiar el nombre de usuario no la mueve. Si otros equipos aceptan el inicio de sesión y este rechaza cada cuenta nueva, actualice los identificadores. Los números de serie del disco se reescriben en el panel. Las direcciones MAC, los ID de GPU y las huellas relacionadas van en el mismo paso. El inicio de sesión puede usar un perfil de hardware limpio. Una sanción que sigue en la cuenta no se levanta."
+        },
+        {
+          "type": "h2",
+          "text": "Familias antitrampas descritas en esta página"
+        },
+        {
+          "type": "p",
+          "text": "Riot Vanguard (Valorant) es una nota en esta página. Easy Anti-Cheat es otra. BattlEye también figura. Ricochet (Call of Duty) aparece con ACE y con Javelin. Se incluyen pilas comparables. La suplantación puede entrar en conflicto con los términos del editor. Puede traer nuevas sanciones. Tras una actualización del proveedor, una nota antitrampas listada puede terminar sin aviso. Las reglas de detección cambian en el proveedor. Lea esta página y confirme el título antes del pago."
+        },
+        {
+          "type": "h2",
+          "text": "Limpieza incluida en la licencia"
+        },
+        {
+          "type": "p",
+          "text": "Se incluye un limpiador que elimina restos tras la suplantación. Termine los cambios de identificador, ejecute esa limpieza e inicie el juego en el orden que indica la guía del portal activo."
+        },
+        {
+          "type": "h2",
+          "text": "Requisitos en este PC"
+        },
+        {
+          "type": "p",
+          "text": "Windows 10 u 11, 64 bits, es el sistema aquí. La suplantación y el limpiador requieren derechos de administrador. En Seguridad de Windows, HVCI y Core Isolation permanecen activos. Internet debe mantenerse para activación y actualizaciones. En firmware, TPM y Secure Boot permanecen activos."
+        }
+      ],
+      "overview": {
+        "title": "Identificadores de hardware y limpieza",
+        "paragraphs": [
+          "HWID Spoofer renueva números de serie de disco, direcciones MAC, identificadores de GPU y otras huellas indicadas. La licencia incluye limpieza de rastros. Confirma la cobertura del juego antes de comprar.",
+          "Cambiar los identificadores no elimina una sanción guardada en la cuenta. Revisa la documentación, los permisos de administrador y los ajustes de seguridad exigidos antes de seguir la instalación."
+        ]
+      },
+      "goodToKnow": "Ejecute el cambio de identificador y el limpiador, en el orden de la guía del portal, antes de abrir el juego que levantó la marca de hardware. Vuelva a leer las notas antitrampas en el banner de estado antes de pagar.",
+      "limitations": "Este producto es para marcas de ID de hardware. Una sanción de cuenta que sigue activa permanece activa. La suplantación puede entrar en conflicto con los términos del editor y traer nuevas sanciones. Una actualización del proveedor puede terminar una nota antitrampas listada sin aviso previo en esta página.",
+      "acquisitionTitle": "Pedido de esta licencia HWID",
+      "acquisitionSteps": [
+        {
+          "num": "01",
+          "title": "Compare su título con la lista",
+          "desc": "La cobertura publicada nombra Riot Vanguard. Easy Anti-Cheat va con BattlEye en esa lista. Ricochet está con familias relacionadas. Compare su título con la lista y con el banner en {siteDomain} antes de pagar."
+        },
+        {
+          "num": "02",
+          "title": "Elija 31 días o lifetime",
+          "desc": "Cualquier licencia incluye el panel del operador y el limpiador de rastros."
+        },
+        {
+          "num": "03",
+          "title": "Configure Windows antes de la primera suplantación",
+          "desc": "En Seguridad de Windows, active HVCI y Core Isolation. En firmware, active TPM y Secure Boot. Haga ambos antes de la primera sesión. También se requieren derechos de administrador en este PC para la suplantación y el limpiador."
+        },
+        {
+          "num": "04",
+          "title": "Cambie IDs, limpie e inicie",
+          "desc": "El orden de la guía del portal es el cambio de identificador, luego la limpieza incluida, luego el cliente del juego."
+        }
+      ],
+      "systemRequirements": [
+        "Windows 10 u 11, 64 bits.",
+        "En Seguridad de Windows, HVCI y Core Isolation activos.",
+        "Derechos de administrador para la suplantación y el limpiador.",
+        "Internet estable para activación y actualizaciones.",
+        "TPM y Secure Boot activos en BIOS/UEFI."
+      ],
+      "gallery": [
+        {
+          "alt": "Ventana Device que lista DISK, MOBO, Display, UUID, GPU y Network como changed o unchanged.",
+          "caption": "Filas de comprobación de series",
+          "captionDesc": "Tras un ciclo de suplantación, cada fila indica si ese valor de hardware cambió."
+        },
+        {
+          "alt": "Ventana Device con Permanent Spoof, GPU spoof activo, ethernet apagado y un campo seed.",
+          "caption": "Controles de firmware",
+          "captionDesc": "Desde esta pantalla de firmware puede activar suplantación de GPU o ethernet, escribir una semilla y aplicar un cambio permanente."
+        }
+      ]
+    },
+    "skin-changer": {
+      "body": [
+        {
+          "type": "h2",
+          "text": "Qué dibuja el cliente"
+        },
+        {
+          "type": "p",
+          "text": "Este cliente ligero dibuja skins premium de armas. También dibuja atuendos de personaje. También dibuja variantes raras de cuchillo en juegos compatibles. Esos cosméticos no requieren cada uno una compra aparte. Un acabado no es un bien real."
+        },
+        {
+          "type": "h2",
+          "text": "Visible solo en su pantalla"
+        },
+        {
+          "type": "p",
+          "text": "El aspecto permanece en su pantalla. Los inventarios no ganan artículos. El comercio sigue siendo imposible. Al cerrar el cliente desaparecen las imágenes. No se espera que otros jugadores vean el acabado."
+        },
+        {
+          "type": "h2",
+          "text": "La lista compatible puede cambiar"
+        },
+        {
+          "type": "p",
+          "text": "Los juegos principales están listados hoy. Un parche puede quitar una entrada de esa lista. Una actualización de Windows también puede cambiar esa lista. Antes de comprar, pregunte al soporte si su título sigue en la lista. Un cliente cosmético aún puede entrar en conflicto con los términos del juego y provocar acción sobre la cuenta."
+        },
+        {
+          "type": "h2",
+          "text": "Configuración del PC para el cliente cosmético"
+        },
+        {
+          "type": "p",
+          "text": "Se requiere Windows 10 u 11, con HVCI y Core Isolation activos, y con TPM y Secure Boot activos. Tras la compra también necesita acceso al cargador."
+        }
+      ],
+      "overview": {
+        "title": "Cosméticos locales para títulos compatibles",
+        "paragraphs": [
+          "Skin Changer muestra acabados de armas, atuendos y variantes de cuchillos en los juegos que admite. La biblioteca se usa desde un cliente local; no es una compra individual de cada objeto.",
+          "Los aspectos solo se muestran en tu cliente. No crean artículos comerciables ni se añaden al inventario. Confirma el título y la versión con soporte; la lista principal no confirma compatibilidad cosmética con Among Us."
+        ]
+      },
+      "goodToKnow": "El cosmético aparece solo dentro de su cliente local. El inventario no recibe el artículo. Pregunte al personal si el título está cubierto antes del pago.",
+      "limitations": "Un cliente cosmético aún puede entrar en conflicto con los términos del juego y provocar acción sobre la cuenta. Un acabado no es un bien real. No se puede comerciar. Desaparece al salir del cliente. Un parche o una actualización de Windows puede cambiar qué juegos y artículos están listados.",
+      "acquisitionTitle": "Antes del cliente cosmético",
+      "acquisitionSteps": [
+        {
+          "num": "01",
+          "title": "Pregunte si su juego sigue listado",
+          "desc": "Los títulos principales están cubiertos, y un parche puede mover esa lista. Envíe al soporte el nombre del juego antes del pago y pregunte si esos cosméticos siguen listados."
+        },
+        {
+          "num": "02",
+          "title": "Elija cuánto dura la licencia cosmética",
+          "desc": "La biblioteca en sí no cambia con el plazo. Las opciones, condiciones de acceso y precios actuales aparecen al pagar."
+        },
+        {
+          "num": "03",
+          "title": "Prepare Windows para el cliente cosmético",
+          "desc": "Antes de la primera sesión, Seguridad de Windows necesita HVCI y Core Isolation. El firmware necesita TPM y Secure Boot."
+        },
+        {
+          "num": "04",
+          "title": "Elija aspectos dentro del cliente",
+          "desc": "Cuando el portal haya entregado acceso, abra el cliente ligero. Para esa sesión, elija un skin de arma, un atuendo o una variante de cuchillo."
+        }
+      ],
+      "systemRequirements": [
+        "Windows 10 u 11, 64 bits.",
+        "Core Isolation y HVCI activos en Seguridad de Windows.",
+        "Secure Boot y TPM activos en BIOS/UEFI.",
+        "Internet, más acceso al cargador, tras la compra."
+      ],
+      "gallery": [
+        {
+          "alt": "Escudo Skin Changer con rifles cruzados, revólveres y destellos de estrella.",
+          "caption": "Marca cosmética",
+          "captionDesc": "Acabados de armas, atuendos de personaje y estilos de cuchillo se dibujan solo en su pantalla."
+        }
+      ]
+    },
+    "cloud-dma": {
+      "body": [
+        {
+          "type": "h2",
+          "text": "Cloud DMA en un PC con Windows"
+        },
+        {
+          "type": "p",
+          "text": "El instalador prepara el entorno virtual en tu PC y activa el servicio mediante una conexión cifrada."
+        },
+        {
+          "type": "h2",
+          "text": "Pedido"
+        },
+        {
+          "type": "p",
+          "text": "Cloud DMA puede requerir GREENWARD, Static Server y AWS como compras separadas. Consulta los requisitos y el precio vigente al pagar."
+        }
+      ],
+      "overview": {
+        "title": "Cloud DMA en un PC con Windows",
+        "paragraphs": [
+          "El instalador prepara el entorno virtual en tu PC y activa el servicio mediante una conexión cifrada.",
+          "Cloud DMA puede requerir GREENWARD, Static Server y AWS como compras separadas. Consulta los requisitos y el precio vigente al pagar."
+        ]
+      },
+      "goodToKnow": "Cloud DMA puede requerir GREENWARD, Static Server y AWS como compras separadas. Consulta los requisitos y el precio vigente al pagar.",
+      "limitations": "Cloud DMA está diseñado para un solo PC. Los sistemas que necesitan un dispositivo DMA externo o un segundo equipo quedan fuera de su alcance.",
+      "acquisitionTitle": "Configuración",
+      "acquisitionSteps": [
+        {
+          "num": "01",
+          "title": "Comprueba Windows y el firmware",
+          "desc": "Confirma que tu edición de Windows admite Hyper-V y activa la virtualización en el firmware."
+        },
+        {
+          "num": "02",
+          "title": "Revisa las compras adicionales",
+          "desc": "Compra GREENWARD, Static Server y AWS por separado."
+        },
+        {
+          "num": "03",
+          "title": "Elige el acceso de por vida",
+          "desc": "Las opciones, condiciones de acceso y precios actuales aparecen al pagar."
+        },
+        {
+          "num": "04",
+          "title": "Ejecuta la instalación guiada",
+          "desc": "Instala el entorno Hyper-V y actívalo con una conexión estable."
+        }
+      ],
+      "systemRequirements": [
+        "Windows 10 u 11 de 64 bits con Hyper-V disponible. Se recomienda Pro, Enterprise o Education.",
+        "Intel VT-x o AMD-V activado en el firmware, con TPM y arranque seguro.",
+        "HVCI y aislamiento del núcleo activos en Seguridad de Windows.",
+        "Al menos 8 GB de RAM. Se recomiendan 16 GB.",
+        "Banda ancha estable para la activación y la conexión al servicio."
+      ],
+      "fullFeatures": [
+        "Configuración en un solo PC",
+        "Instalación guiada de Hyper-V",
+        "Activación cifrada",
+        "Acceso de por vida"
+      ],
+      "gallery": [
+        {
+          "alt": "Icono de Cloud DMA con una nube brillante de color morado y azul",
+          "caption": "Configuración en un solo PC",
+          "captionDesc": "Hyper-V se ejecuta en el PC y se conecta al servicio para la activación."
+        }
+      ]
+    }
+  }
+}

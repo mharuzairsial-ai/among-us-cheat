@@ -1,0 +1,931 @@
+{
+  "site": {
+    "name": "{siteName}",
+    "domain": "{siteDomain}",
+    "title": "Among Us Cheats | Player, Vent, Task & Body",
+    "description": "Among Us Cheats für Windows 10 und 11 mit Player, Vent, Task, Body und aufnahmegeschütztem Overlay. Cloud DMA ist erforderlich."
+  },
+  "nav": [
+    {
+      "id": "products",
+      "href": "/products/",
+      "label": "Produkte",
+      "shortLabel": "Produkte",
+      "sheetLabel": "Produkte ansehen"
+    },
+    {
+      "id": "blog",
+      "href": "/blog/",
+      "label": "Blog",
+      "sheetLabel": "Blog lesen"
+    },
+    {
+      "id": "forum",
+      "href": "/forum/",
+      "label": "Forum",
+      "sheetLabel": "Forum öffnen"
+    },
+    {
+      "id": "faq",
+      "href": "/faq/",
+      "label": "FAQ",
+      "sheetLabel": "Fragen vor dem Kauf"
+    },
+    {
+      "id": "support",
+      "href": "/support/",
+      "label": "Support",
+      "sheetLabel": "Hilfe erhalten"
+    }
+  ],
+  "hero": {
+    "status": "Cloud DMA erforderlich · Windows 10 & 11 · Setup prüfen",
+    "eyebrow": "Bereite dein Setup vor der nächsten Runde vor",
+    "titleLead": "Among Us ",
+    "titleAccent": "Cheats",
+    "subtitle": "Player, Vent, Task und Body mit einem aufnahmegeschützten Overlay. Cloud DMA erforderlich.",
+    "ctaPrimary": "Produkte ansehen",
+    "metrics": [
+      {
+        "label": "Funktionsgruppen",
+        "strong": "4"
+      },
+      {
+        "label": "Windows",
+        "strong": "10 / 11"
+      },
+      {
+        "label": "Cloud DMA",
+        "strong": "Erforderlich"
+      },
+      {
+        "label": "Overlay",
+        "strong": "Aufnahmeschutz"
+      }
+    ],
+    "statusPills": [
+      "Player",
+      "Vent",
+      "Task",
+      "Body",
+      "Aufnahmegeschütztes Overlay",
+      "Cloud DMA erforderlich",
+      "Windows 10",
+      "Windows 11",
+      "HVCI aktiv",
+      "TPM aktiv",
+      "Secure Boot aktiv"
+    ]
+  },
+  "features": {
+    "eyebrow": "Funktionen",
+    "title": "Among-Us-Funktionen und das passende Setup",
+    "subtitle": "Vier Funktionsgruppen, ein aufnahmegeschütztes Overlay und klare Windows-Anforderungen. Lies die Produktdetails vor dem Kauf.",
+    "items": [
+      {
+        "title": "Player",
+        "subtitle": "Die Crew im Mittelpunkt.",
+        "desc": "Player ist eine der vier aufgeführten Gruppen. Prüfe die aktuellen Bedienelemente vor dem Kauf; Rollenanzeige und automatische Aktionen wurden nicht bestätigt.",
+        "bullets": [
+          "Bedienelemente prüfen",
+          "Anforderungen lesen",
+          "Spielversion bestätigen",
+          "Aktuelle Anleitung nutzen"
+        ],
+        "tags": [
+          "spieler",
+          "crew"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-12 lg:col-start-1 lg:row-start-1"
+      },
+      {
+        "title": "Vent",
+        "subtitle": "Eine eigene Gruppe für Lüftungsschächte.",
+        "desc": "Impostoren nutzen Lüftungsschächte zur Bewegung durch das Schiff. Das Produkt führt Vent auf; die genauen Bedienelemente stehen in der aktuellen Anleitung.",
+        "bullets": [
+          "Bedienelemente prüfen",
+          "Anforderungen lesen",
+          "Spielversion bestätigen",
+          "Aktuelle Anleitung nutzen"
+        ],
+        "tags": [
+          "lüftung",
+          "schiff"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-2"
+      },
+      {
+        "title": "Task",
+        "subtitle": "Aufgaben getrennt betrachten.",
+        "desc": "Crewmitglieder erledigen Aufgaben und beobachten verdächtiges Verhalten. Task ist aufgeführt; automatische Aufgabenerledigung ist keine bestätigte Funktion.",
+        "bullets": [
+          "Bedienelemente prüfen",
+          "Anforderungen lesen",
+          "Spielversion bestätigen",
+          "Aktuelle Anleitung nutzen"
+        ],
+        "tags": [
+          "aufgaben",
+          "crew"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-3"
+      },
+      {
+        "title": "Body",
+        "subtitle": "Eine separate Funktionsgruppe.",
+        "desc": "Leichen können Meldungen und Meetings auslösen. Body ist neben Player, Vent und Task aufgeführt. Prüfe das genaue Verhalten in der aktuellen Dokumentation.",
+        "bullets": [
+          "Bedienelemente prüfen",
+          "Anforderungen lesen",
+          "Spielversion bestätigen",
+          "Aktuelle Anleitung nutzen"
+        ],
+        "tags": [
+          "leichen",
+          "meetings"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-3"
+      },
+      {
+        "title": "Aufnahmegeschütztes Overlay",
+        "subtitle": "Prüfe deine Aufnahmemethode.",
+        "desc": "Das Overlay ist enthalten. Erstelle vor dem Stream eine lokale Aufnahme mit deinem tatsächlichen Setup, da Aufnahmemethoden unterschiedlich reagieren können.",
+        "bullets": [
+          "Bedienelemente prüfen",
+          "Anforderungen lesen",
+          "Spielversion bestätigen",
+          "Aktuelle Anleitung nutzen"
+        ],
+        "tags": [
+          "overlay",
+          "capture"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:col-start-1 lg:row-start-4"
+      },
+      {
+        "title": "Cloud DMA erforderlich",
+        "subtitle": "Plane die gesamte Installation.",
+        "desc": "Das Hauptprodukt benötigt Cloud DMA. Prüfe dessen Produktseite und separate Abhängigkeiten vor dem Kauf der Among-Us-Lizenz.",
+        "bullets": [
+          "Cloud DMA",
+          "Anforderungen lesen",
+          "Spielversion bestätigen",
+          "Aktuelle Anleitung nutzen"
+        ],
+        "tags": [
+          "Cloud DMA",
+          "Windows"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-4 lg:row-span-2 lg:col-start-9 lg:row-start-4"
+      },
+      {
+        "title": "Windows 10 & 11",
+        "subtitle": "Verwende einen unterstützten PC.",
+        "desc": "Windows 10 und Windows 11 werden unterstützt. Das Angebot gilt für Among Us unter Windows; Mobilgeräte und Konsolen sind nicht bestätigt.",
+        "bullets": [
+          "Windows 10",
+          "Windows 11",
+          "Spielversion bestätigen",
+          "Aktuelle Anleitung nutzen"
+        ],
+        "tags": [
+          "Windows",
+          "setup"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-6"
+      },
+      {
+        "title": "Sicherheit aktiviert",
+        "subtitle": "Lass die geforderten Schutzfunktionen an.",
+        "desc": "HVCI, Kernisolierung, TPM und Secure Boot müssen aktiv sein. Prüfe Windows-Sicherheit und Firmware vor der Installation.",
+        "bullets": [
+          "HVCI aktiv",
+          "Kernisolierung aktiv",
+          "TPM aktiv",
+          "Secure Boot aktiv"
+        ],
+        "tags": [
+          "Windows",
+          "setup"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-6"
+      },
+      {
+        "title": "Vor der ersten Runde",
+        "subtitle": "Prüfe die gesamte Umgebung.",
+        "desc": "Bestätige Windows, Cloud DMA und den aktuellen Spiel-Build gemeinsam. Frage bei unklaren Schritten über die vorhandenen Support-Kanäle nach.",
+        "bullets": [
+          "Bedienelemente prüfen",
+          "Anforderungen lesen",
+          "Spielversion bestätigen",
+          "Aktuelle Anleitung nutzen"
+        ],
+        "tags": [
+          "Windows",
+          "setup"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-2"
+      }
+    ]
+  },
+  "whyUs": {
+    "eyebrow": "Warum wir",
+    "title": "Among-Us-Funktionen mit klaren Anforderungen",
+    "subtitle": "Vergleiche den angegebenen Umfang: Player, Vent, Task, Body, Overlay, Windows und Cloud DMA. Andere Anbieter unterscheiden sich.",
+    "usLabel": "{siteName}",
+    "otherLabel": "Andere Anbieter",
+    "rows": [
+      {
+        "title": "Player-Funktionen",
+        "desc": "Player ist eine aufgeführte Gruppe. Kläre die aktuellen Bedienelemente vor dem Kauf."
+      },
+      {
+        "title": "Vent, Task und Body",
+        "desc": "Drei separate Gruppen. Die aktuelle Dokumentation erklärt die jeweils verfügbaren Aktionen."
+      },
+      {
+        "title": "Aufnahmegeschütztes Overlay",
+        "desc": "Enthalten. Prüfe eine gespeicherte lokale Aufnahme vor dem Stream."
+      },
+      {
+        "title": "Windows 10 und 11",
+        "desc": "Beide Betriebssysteme werden für das Hauptprodukt unterstützt."
+      },
+      {
+        "title": "Sicherheitsanforderungen",
+        "desc": "HVCI, Kernisolierung, TPM und Secure Boot müssen aktiviert bleiben."
+      },
+      {
+        "title": "Cloud DMA erforderlich",
+        "desc": "Cloud DMA ist erforderlich. Setup und zusätzliche Abhängigkeiten stehen auf dessen Produktseite."
+      }
+    ],
+    "metrics": [
+      {
+        "title": "Funktionsgruppen",
+        "value": "4",
+        "desc": "Player, Vent, Task und Body mit einem aufnahmegeschützten Overlay. Cloud DMA erforderlich."
+      },
+      {
+        "title": "Windows-Unterstützung",
+        "value": "10 / 11",
+        "desc": "Bereite die erforderliche Umgebung vor der Installation von Among Us Cheats vor."
+      },
+      {
+        "title": "Sicherheitseinstellungen",
+        "value": "ON",
+        "desc": "HVCI muss aktiviert sein. Kernisolierung muss aktiviert sein. TPM muss in der Firmware aktiviert sein. Secure Boot muss in der Firmware aktiviert sein."
+      }
+    ],
+    "variesLabel": "Variiert"
+  },
+  "setup": {
+    "eyebrow": "Einrichtungsanleitung",
+    "titleLead": "Bereite dein Among-Us-Setup vor in",
+    "titleHighlight": "drei Schritten",
+    "intro": "Prüfe Windows und Cloud DMA vor dem Kauf. Befolge danach die aktuellen Installationshinweise für dein Produkt.",
+    "ctaPrimary": "Produkt ansehen",
+    "ctaSecondary": "Setup-FAQ lesen",
+    "ctaPrimaryHref": "/cheats/",
+    "ctaSecondaryHref": "/faq/",
+    "steps": [
+      {
+        "step": "Schritt 1",
+        "title": "Windows und Sicherheit prüfen",
+        "desc": "Nutze Windows 10 oder 11 mit aktiviertem HVCI, Kernisolierung, TPM und Secure Boot."
+      },
+      {
+        "step": "Schritt 2",
+        "title": "Cloud DMA vorbereiten",
+        "desc": "Cloud DMA ist erforderlich. Lies die Produktseite und alle Abhängigkeiten vor der Installation."
+      },
+      {
+        "step": "Schritt 3",
+        "title": "Aktuelle Anleitung befolgen",
+        "desc": "Nutze die Hinweise deiner Bestellung. Bestätige den Spiel-Build und teste die Overlay-Aufnahme vor einer Sitzung."
+      }
+    ]
+  },
+  "compatibility": {
+    "eyebrow": "Plattformunterstützung",
+    "title": "Klare Anforderungen für Windows.",
+    "subtitle": "Bereite die erforderliche Umgebung vor der Installation von Among Us Cheats vor.",
+    "items": [
+      "Windows 10 & 11",
+      "Among Us für PC",
+      "Cloud DMA erforderlich",
+      "HVCI aktiv",
+      "Kernisolierung aktiv",
+      "TPM aktiv",
+      "Secure Boot aktiv"
+    ]
+  },
+  "cheats": {
+    "eyebrow": "Hauptprodukt",
+    "title": "Among Us Cheats",
+    "subtitle": "Player, Vent, Task und Body mit einem aufnahmegeschützten Overlay. Cloud DMA erforderlich.",
+    "viewAll": "Produktdetails ansehen",
+    "explore": "Entdecken",
+    "items": [
+      {
+        "badge": "Hauptprodukt",
+        "tier": "Windows",
+        "name": "Among Us Cheats",
+        "title": "Among Us Cheats für Windows",
+        "desc": "Player, Vent, Task und Body mit einem aufnahmegeschützten Overlay. Cloud DMA erforderlich.",
+        "homeDesc": "Vier Funktionsgruppen und ein Overlay für Windows 10 und 11. Prüfe die Cloud-DMA-Abhängigkeit vor dem Kauf.",
+        "heroDesc": "Player, Vent, Task und Body mit aufnahmegeschütztem Overlay. Windows 10 und 11 werden unterstützt. Cloud DMA sowie aktiviertes HVCI, Kernisolierung, TPM und Secure Boot sind erforderlich.",
+        "features": [
+          "Player",
+          "Vent",
+          "Task",
+          "Body",
+          "Aufnahmegeschütztes Overlay",
+          "Cloud DMA erforderlich"
+        ],
+        "more": 0,
+        "href": "/cheats/",
+        "variant": "essential"
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "Shop",
+    "title": "Unsere Produkte",
+    "subtitle": "Vergleichen Sie Cheat-Menü und Utilities in dieser Übersicht. Öffnen Sie eine Produktseite für Funktionsliste und Checkout.",
+    "viewAll": "Alle Cheats ansehen",
+    "backToCheats": "Zurück zum Produkt",
+    "showcaseHeading": "Produktübersicht",
+    "experience": {
+      "eyebrow": "Ablauf",
+      "title": "Funktionsgruppen · Setup-Grundlagen",
+      "subtitle": "Prüfe Funktionen und Anforderungen. Die Galerie zeigt bereitgestellte Werbegrafiken.",
+      "previewLabel": "Among-Us-Werbegrafiken",
+      "accessDividerTop": "Vorschau",
+      "accessDividerBottom": "Zugang"
+    },
+    "hwidPage": {
+      "showcaseHeading": "Panel-Aufnahmen",
+      "overviewSubtitle": "Welche IDs das Panel umschreibt, welche Anti-Cheat-Familien gelistet sind und wie ein Maschinen-Flag von einer Kontosanktion abweicht.",
+      "highlights": {
+        "eyebrow": "Kurzüberblick",
+        "title": "Was eine Hardware-Aktualisierung abdeckt",
+        "desc": "Nach einem Hardware-Flag kann das Panel Disk-IDs umschreiben. Es kann MAC-IDs und GPU-IDs sowie verwandte IDs umschreiben. Ziel ist eine Anmeldung auf diesem PC. Tabellen weiter unten listen die Zeilen."
+      },
+      "featuresSection": {
+        "eyebrow": "Gelistete Zeilen",
+        "title": "IDs und veröffentlichte Familien",
+        "desc": "Eine Zeile nennt ein Fingerabdruckfeld, das das Panel bearbeitet, oder eine Anti-Cheat-Familie auf dieser Seite."
+      },
+      "experience": {
+        "eyebrow": "Nach dem Checkout",
+        "title": "Panel-Notizen, dann Portal-Ablauf",
+        "subtitle": "Hinweise zum Panel stehen links. Lizenzlieferung und Setup-Reihenfolge stehen rechts.",
+        "previewLabel": "Panel-Aufnahmen",
+        "accessDividerTop": "Panel",
+        "accessDividerBottom": "Ablauf"
+      },
+      "highlightsMore": "{count} weitere Zeilen stehen in der Funktionstabelle weiter unten."
+    },
+    "utilityPages": {
+      "skin-changer": {
+        "showcaseHeading": "Client-Rahmen",
+        "overviewSubtitle": "Wo der Finish gezeichnet wird, was nicht in Ihr Inventar geht und wie Sie einen Titel vor dem Checkout prüfen.",
+        "highlights": {
+          "eyebrow": "Bibliothek",
+          "title": "Die Finish-Bibliothek auf diesem PC",
+          "desc": "Premium-Waffen-Skins sind in der Bibliothek. Outfits und Messer-Stile in unterstützten Spielen ebenfalls. Jeder Einzelkauf entfällt."
+        },
+        "featuresSection": {
+          "eyebrow": "Gruppen",
+          "title": "Kosmetik-Gruppen",
+          "desc": "Diese Finish-Typen stehen bereit, sobald die Kosmetik-Lizenz aktiv ist."
+        },
+        "experience": {
+          "eyebrow": "Wenn der Zugang da ist",
+          "title": "Aufnahmen, dann Portal-Zugang",
+          "subtitle": "Aufnahme-Notizen links. Rechts Portal-Zugang und Menü-Setup.",
+          "previewLabel": "Aufnahmen",
+          "accessDividerTop": "Rahmen",
+          "accessDividerBottom": "Ablauf"
+        },
+        "highlightsMore": "{count} weitere Kosmetik-Zeilen stehen weiter unten auf dieser Seite."
+      },
+      "cloud-dma": {
+        "showcaseHeading": "Einrichtung",
+        "overviewSubtitle": "Prüfe Windows, Hyper-V und die erforderlichen separaten Käufe vor der Bestellung.",
+        "highlights": {
+          "eyebrow": "Kurz",
+          "title": "Cloud DMA auf einem Windows-PC",
+          "desc": "Das Installationsprogramm richtet die virtuelle Umgebung auf deinem PC ein und aktiviert den Dienst über eine verschlüsselte Verbindung."
+        },
+        "featuresSection": {
+          "eyebrow": "Enthalten",
+          "title": "Cloud DMA",
+          "desc": "Cloud DMA kann GREENWARD, Static Server und AWS als separate Käufe erfordern. Prüfe die Voraussetzungen und den aktuellen Preis beim Checkout."
+        },
+        "experience": {
+          "eyebrow": "Einrichtung",
+          "title": "Vom Kauf zur Aktivierung",
+          "subtitle": "Prüfe Windows, Hyper-V und die erforderlichen separaten Käufe vor der Bestellung.",
+          "previewLabel": "Einrichtung",
+          "accessDividerTop": "Einrichtung",
+          "accessDividerBottom": "Bestellung"
+        },
+        "highlightsMore": "{count} weitere Funktionszeilen stehen weiter unten auf dieser Seite."
+      }
+    },
+    "swipeHint": "Für weitere Bilder wischen",
+    "checkoutEyebrow": "Checkout",
+    "checkoutSelect": "Abo wählen",
+    "checkoutSingle": "Kaufoption",
+    "checkoutTotal": "Gesamt",
+    "bestValue": "Bester Wert",
+    "planWeekly": "1 Woche",
+    "planWeeklyNote": "7 Tage",
+    "planMonthly": "Monatlich",
+    "planLifetime": "Lifetime",
+    "planOneTime": "Einmaliger Zugang",
+    "planPerMonth": "31 Tage Zugang",
+    "planOneTimeNote": "Unbegrenzter Zugang",
+    "get": "Holen",
+    "explore": "Entdecken",
+    "buyNow": "Kaufoptionen ansehen",
+    "viewDetails": "Details ansehen",
+    "items": [
+      {
+        "badge": "Verfügbar",
+        "category": "Hardware-Utility",
+        "title": "HWID Spoofer",
+        "subtitle": "Disk-Seriennummern, MAC-Adressen und GPU-IDs erhalten einen neuen Durchlauf. Der Cleaner in der Lizenz läuft vor der nächsten Anmeldung.",
+        "desc": "Hardwarekennungen erneuern und Spuren bereinigen mit einer separaten Lizenz. Kontosanktionen bleiben bestehen; kläre den Titel vor dem Kauf.",
+        "features": [
+          "Disk-Serien-Umschreibung",
+          "MAC-Umschreibung",
+          "GPU-ID-Umschreibung",
+          "Cleaner in der Lizenz"
+        ],
+        "more": 0,
+        "href": "/hwid-spoofer/"
+      },
+      {
+        "badge": "Verfügbar",
+        "category": "Infrastruktur für einen PC",
+        "title": "Cloud DMA",
+        "subtitle": "Hyper-V-Umgebung für einen Windows-PC mit geführter Installation und verschlüsselter Aktivierung.",
+        "desc": "Cloud DMA kann GREENWARD, Static Server und AWS als separate Käufe erfordern. Prüfe die Voraussetzungen und den aktuellen Preis beim Checkout.",
+        "features": [
+          "Einrichtung auf einem PC",
+          "Geführte Hyper-V-Installation",
+          "Verschlüsselte Aktivierung",
+          "Lebenslanger Zugriff"
+        ],
+        "more": 0,
+        "href": "/cloud-dma/"
+      },
+      {
+        "badge": "Verfügbar",
+        "category": "Bildschirm-Kosmetik",
+        "title": "Client Skin Changer für unterstützte Titel",
+        "subtitle": "Waffen-Skins und Outfits, auf diesem PC gezeichnet, ohne separaten Kauf je Cosmetic.",
+        "desc": "Lokale Vorschau von Oberflächen, Outfits und Messern in unterstützten Spielen. Keine handelbaren Inventargegenstände; prüfe die Titelunterstützung.",
+        "features": [
+          "Waffen-Finish-Looks",
+          "Outfit-Looks",
+          "Messer-Stil-Looks",
+          "Wichtige Titel abgedeckt"
+        ],
+        "more": 0,
+        "href": "/skin-changer/"
+      }
+    ]
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Guides und Updates",
+    "subtitle": "Among-Us-Funktionen, Cloud-DMA-Planung und Windows-Prüfungen.",
+    "latestTitle": "Among-Us-Anleitungen: Funktionen, Setup und Aufnahme",
+    "latestSubtitle": "Lies die praktischen Prüfungen zu Sicherheit, Abhängigkeiten und Overlay-Aufnahme.",
+    "filterAll": "Alle Artikel",
+    "emptyFilter": "Keine Artikel passen zu diesem Filter.",
+    "emptyArchive": "Noch keine Artikel. Neue Guides erscheinen hier.",
+    "viewAll": "Alle Artikel ansehen",
+    "read": "Ganzen Artikel lesen",
+    "articleActionsAria": "Weiterlesen",
+    "buyCta": "Among Us Cheats kaufen",
+    "buyHwidCta": "HWID-Lizenz kaufen",
+    "moreArticles": "Weitere Artikel",
+    "sidebarAria": "Artikel-Seitenleiste",
+    "tocTitle": "In diesem Artikel",
+    "relatedTitle": "Verwandte Guides",
+    "filterToolbarAria": "Artikel nach Thema filtern",
+    "items": []
+  },
+  "workflow": {
+    "eyebrow": "So funktioniert es",
+    "badge": "4 Setup-Prüfungen",
+    "titleBefore": "Von den Anforderungen zum",
+    "titleHighlight": "vorbereiteten Setup.",
+    "subtitle": "Prüfe die vollständige Umgebung vor der aktuellen Installationsanleitung.",
+    "ctaLabel": "Produkt ansehen",
+    "ctaHref": "/cheats/",
+    "ctaSecondary": "Setup-FAQ",
+    "ctaSecondaryHref": "/faq/",
+    "items": [
+      {
+        "num": "01",
+        "phase": "Windows",
+        "title": "Windows prüfen",
+        "desc": "Windows 10 und 11 werden unterstützt. Prüfe deine Version vor dem Kauf."
+      },
+      {
+        "num": "02",
+        "phase": "Sicherheit",
+        "title": "Vier Einstellungen aktiviert lassen",
+        "desc": "HVCI, Kernisolierung, TPM und Secure Boot müssen aktiviert sein."
+      },
+      {
+        "num": "03",
+        "phase": "Abhängigkeit",
+        "title": "Cloud DMA prüfen",
+        "desc": "Cloud DMA ist erforderlich. Prüfe eigene Anforderungen und separate Käufe."
+      },
+      {
+        "num": "04",
+        "phase": "Installation",
+        "title": "Installationshinweise befolgen",
+        "desc": "Nutze deine Bestellhinweise und prüfe eine lokale Aufnahme vor dem Stream."
+      }
+    ]
+  },
+  "support": {
+    "eyebrow": "Support",
+    "title": "Among Us Cheats Support",
+    "subtitle": "Hilfe bei Bestellungen, Anleitungen zur Einrichtung und Antworten auf häufige Fragen.",
+    "channels": [
+      {
+        "id": "tickets",
+        "title": "Support-Tickets",
+        "desc": "Melden Sie sich an, um Hilfe zu Bestellungen, Ihrem Konto oder der Einrichtung zu erhalten und Antworten zu verfolgen.",
+        "linkLabel": "Ticket eröffnen"
+      },
+      {
+        "id": "documentation",
+        "title": "Setup-Anleitungen",
+        "desc": "Lesen Sie, wie Sie das Produkt installieren, Ihren Lizenzschlüssel finden und häufige Fehler beheben.",
+        "linkLabel": "Anleitungen lesen"
+      },
+      {
+        "id": "faq",
+        "title": "Häufige Fragen",
+        "desc": "Finden Sie Antworten zu Zahlungen, Lieferung, Kontozugriff und Bestellstatus.",
+        "linkLabel": "FAQ lesen"
+      }
+    ],
+    "ticketTitle": "Was in ein Ticket gehört",
+    "ticketItems": [
+      {
+        "title": "Bestellnummer",
+        "desc": "Geben Sie bei Fragen zur Zahlung oder Lieferung Ihre Bestellnummer an."
+      },
+      {
+        "title": "Angaben zur Einrichtung",
+        "desc": "Nennen Sie bei technischen Problemen das Produkt und Ihre Windows-Version."
+      },
+      {
+        "title": "Fehlerbeschreibung",
+        "desc": "Beschreiben Sie, bei welchem Schritt der Fehler auftrat, und fügen Sie die genaue Meldung oder einen Screenshot hinzu."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Klare Antworten vor dem Checkout.",
+    "subtitle": "Antworten zu Player, Vent, Task, Body, Overlay, Cloud DMA und Windows-Einstellungen.",
+    "items": [
+      {
+        "num": "01",
+        "q": "Was enthält Among Us Cheats?",
+        "a": "Aufgeführt sind Player, Vent, Task, Body und ein aufnahmegeschütztes Overlay. Cloud DMA ist erforderlich. Kläre die aktuellen Funktionen und die Spielversion vor dem Kauf."
+      },
+      {
+        "num": "02",
+        "q": "Was passiert nach dem Kauf?",
+        "a": "Befolge die Liefer- und Installationshinweise deiner externen Bestellung. Bereite Cloud DMA und die erforderlichen Windows-Einstellungen vor. Bei Fragen hilft die Support-Seite."
+      },
+      {
+        "num": "03",
+        "q": "Verhindert das Overlay Kontosperren?",
+        "a": "Der Aufnahmeschutz beschreibt das Verhalten bei Bildschirmaufnahmen. Er garantiert weder Schutz vor Kontosanktionen noch künftige Kompatibilität. Beachte die Spielregeln und die aktuelle Dokumentation."
+      },
+      {
+        "num": "04",
+        "q": "Welche Plattformen werden unterstützt?",
+        "a": "Windows 10 und Windows 11 werden unterstützt. Unterstützung für Mobilgeräte, Konsolen, macOS oder Linux wurde für dieses Produkt nicht bestätigt."
+      },
+      {
+        "num": "05",
+        "q": "Ist Cloud DMA erforderlich?",
+        "a": "Ja. Das Hauptprodukt für Among Us benötigt Cloud DMA. Prüfe dessen Produktseite, Abhängigkeiten und separate Käufe vor der Bestellung."
+      },
+      {
+        "num": "06",
+        "q": "Wo finde ich Produkte und Hilfsprogramme?",
+        "a": "Die <a href=\"/products/\">Produktübersicht</a> enthält Among Us Cheats, HWID Spoofer, Cloud DMA und Skin Changer. Jedes Produkt hat eigene Funktionen, Anforderungen und einen Kauflink."
+      }
+    ]
+  },
+  "footer": {
+    "homeLink": "{siteName}",
+    "tagline": "Player, Vent, Task und Body für Among Us mit aufnahmegeschütztem Overlay. Cloud DMA erforderlich.",
+    "trademark": "{game} ist eine Marke des jeweiligen Rechteinhabers. {siteDomain} ist nicht mit diesem Rechteinhaber verbunden und wird von ihm nicht unterstützt.",
+    "explore": "Entdecken",
+    "exploreLinks": [
+      {
+        "id": "products",
+        "href": "/",
+        "label": "Funktionsübersicht",
+        "ariaLabel": "Funktionen",
+        "scrollTarget": "features"
+      },
+      {
+        "id": "products",
+        "href": "/products/",
+        "label": "Alle Produkte",
+        "ariaLabel": "Alle Produkte"
+      },
+      {
+        "id": "products",
+        "href": "/cheats/",
+        "label": "Cheat-Funktionen und Module",
+        "ariaLabel": "{cheatProduct}"
+      },
+      {
+        "id": "hwidSpoofer",
+        "href": "/hwid-spoofer/",
+        "label": "HWID-Panel",
+        "ariaLabel": "HWID Spoofer"
+      },
+      {
+        "id": "products",
+        "href": "/cloud-dma/",
+        "label": "Cloud DMA",
+        "ariaLabel": "Cloud DMA"
+      },
+      {
+        "id": "products",
+        "href": "/skin-changer/",
+        "label": "Skin-Client",
+        "ariaLabel": "Skin Changer"
+      },
+      {
+        "id": "blog",
+        "href": "/blog/",
+        "label": "Guides und Artikel",
+        "ariaLabel": "Blog"
+      },
+      {
+        "id": "forum",
+        "href": "/forum/",
+        "label": "Community-Forum",
+        "ariaLabel": "Forum"
+      }
+    ],
+    "supportLinks": [
+      {
+        "href": "/faq/",
+        "label": "FAQ vor dem Kauf",
+        "ariaLabel": "FAQ"
+      },
+      {
+        "href": "/support/",
+        "label": "Support kontaktieren",
+        "ariaLabel": "Support"
+      }
+    ],
+    "support": "Support",
+    "legal": "Rechtliches",
+    "privacy": "Datenschutz",
+    "terms": "AGB",
+    "about": "Über uns"
+  },
+  "legalPages": {
+    "about": {
+      "title": "Über Among Us Cheats",
+      "description": "Among Us Cheats und drei separate Hilfsprogramme. Prüfe Funktionen und Anforderungen jedes Produkts.",
+      "sections": [
+        {
+          "heading": "Der Among Us Cheats Store",
+          "paragraphs": [
+            "{siteName} präsentiert Among Us Cheats und separate PC-Hilfsprogramme. Das Hauptprodukt führt Player, Vent, Task, Body und ein aufnahmegeschütztes Overlay auf.",
+            "Among Us stammt von Innersloth. Dieser Store ist weder mit Innersloth verbunden noch von Innersloth unterstützt."
+          ]
+        },
+        {
+          "heading": "Das Produkt vor dem Kauf verstehen",
+          "paragraphs": [
+            "Die Namen beschreiben Funktionsgruppen. Kläre genaue Aktionen und Spielkompatibilität in der aktuellen Dokumentation.",
+            "Optionen und Preise stehen im externen Checkout. Cloud DMA ist für das Hauptprodukt erforderlich."
+          ]
+        },
+        {
+          "heading": "Die vollständige Installation vorbereiten",
+          "paragraphs": [
+            "Nutze Windows 10 oder 11 mit aktiviertem HVCI, Kernisolierung, TPM und Secure Boot.",
+            "Prüfe Cloud DMA und dessen separate Abhängigkeiten vor der Installation."
+          ]
+        },
+        {
+          "heading": "Separate Hilfsprogramme",
+          "paragraphs": [
+            "HWID Spoofer, Skin Changer und Cloud DMA haben eigene Produktseiten und Lizenzen. Jedes Produkt erklärt seine Anforderungen.",
+            "Ein Angebot bestätigt keine Kompatibilität mit jedem Spiel. Frage vor dem Kauf nach deinem konkreten Titel."
+          ]
+        },
+        {
+          "heading": "Passende Hilfe erhalten",
+          "paragraphs": [
+            "FAQ und Anleitungen erklären Funktionen, Cloud DMA, Windows und Aufnahmen.",
+            "Nutze die Support-Seite für Bestell- und Installationsfragen. Nenne bei Bedarf Bestellnummer und genauen Fehler."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Datenschutz",
+      "description": "Analytics, Cookies und die E-Mail, die Sie mit einem Support-Ticket auf {siteDomain} senden.",
+      "sections": [
+        {
+          "heading": "Welche Daten wir erfassen",
+          "paragraphs": [
+            "Wenn Google Analytics aktiv ist, kann es Seitenaufrufe, Gerätetyp, Browser und ungefähre Region speichern. Zahlung und Lizenzlieferung laufen auf externen Checkout-Seiten. {siteDomain} speichert keine Kartennummern."
+          ]
+        },
+        {
+          "heading": "Wie wir Daten nutzen",
+          "paragraphs": [
+            "Analytics zeigen, welche Guides und Produktseiten genutzt werden, damit defekte Links und dünne Seiten behoben werden können. Ein Support-Ticket kann E-Mail und Nachricht behalten, bis der Fall geschlossen ist."
+          ]
+        },
+        {
+          "heading": "Cookies",
+          "paragraphs": [
+            "Cookies auf dieser Seite beschränken sich auf Analytics. Im Browser blockieren und die Seiten laden weiter."
+          ]
+        },
+        {
+          "heading": "Support",
+          "paragraphs": [
+            "Datenschutzfragen über die Support-Seite. Kauf- und Erstattungsregeln stehen in den AGB."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "AGB",
+      "description": "Lizenz-, Liefer- und Erstattungsbedingungen stehen im externen Checkout. Prüfe sie vor dem Kauf und frage den Support nach deiner konkreten Bestellung.",
+      "sections": [
+        {
+          "heading": "Website-Bedingungen",
+          "paragraphs": [
+            "Lizenz-, Liefer- und Erstattungsbedingungen stehen im externen Checkout. Prüfe sie vor dem Kauf und frage den Support nach deiner konkreten Bestellung."
+          ]
+        },
+        {
+          "heading": "Kauf und Installation",
+          "paragraphs": [
+            "Player, Vent, Task und Body mit aufnahmegeschütztem Overlay. Windows 10 und 11 werden unterstützt. Cloud DMA sowie aktiviertes HVCI, Kernisolierung, TPM und Secure Boot sind erforderlich.",
+            "Nutze deine Bestellanleitung. Bestätige den Spiel-Build und prüfe die Aufnahme vor einer Sitzung."
+          ]
+        },
+        {
+          "heading": "Lizenz und Geräte",
+          "paragraphs": [
+            "Lizenz-, Liefer- und Erstattungsbedingungen stehen im externen Checkout. Prüfe sie vor dem Kauf und frage den Support nach deiner konkreten Bestellung."
+          ]
+        },
+        {
+          "heading": "Kompatibilität und Support",
+          "paragraphs": [
+            "Drittsoftware kann nach Updates ausfallen und zu Kontosanktionen führen. Die Kompatibilität kann sich ändern; prüfe die aktuellen Hinweise vor der Nutzung.",
+            "Lizenz-, Liefer- und Erstattungsbedingungen stehen im externen Checkout. Prüfe sie vor dem Kauf und frage den Support nach deiner konkreten Bestellung."
+          ]
+        }
+      ]
+    },
+    "support": {
+      "title": "{siteName} Support",
+      "description": "Loader-Fehler, HWID-Resets und Checkout-Fragen werden über {siteDomain} bearbeitet."
+    }
+  },
+  "common": {
+    "breadcrumbHome": "Start",
+    "breadcrumbProducts": "Produkte",
+    "breadcrumbBlog": "Blog",
+    "breadcrumbForum": "Forum",
+    "breadcrumbFaq": "FAQ",
+    "breadcrumbAbout": "Über uns",
+    "breadcrumbPrivacy": "Datenschutz",
+    "breadcrumbTerms": "AGB",
+    "breadcrumbSupport": "Support",
+    "contactSupport": "Support kontaktieren"
+  },
+  "notFound": {
+    "metaDescription": "Diese Adresse ist keine Seite auf {siteDomain}. Öffnen Sie die Startseite oder die Produktliste.",
+    "title": "Seite nicht gefunden",
+    "documentTitle": "Diese Adresse ist keine Seite",
+    "body": "Diese Adresse fehlt. Zur Startseite zurück oder Produktliste öffnen.",
+    "backHome": "Zur Startseite",
+    "viewProducts": "Produkte ansehen",
+    "viewElite": "Produktseite ansehen"
+  },
+  "pages": {
+    "faq": {
+      "eyebrow": "Hilfe-Center",
+      "title": "FAQ: Among-Us-Funktionen und Setup",
+      "description": "Antworten zu Player, Vent, Task, Body, Overlay, Cloud DMA und Windows-Einstellungen.",
+      "schemaName": "FAQ: Among-Us-Funktionen und Setup",
+      "schemaDescription": "Antworten zu Player, Vent, Task, Body, Overlay, Cloud DMA und Windows-Einstellungen."
+    },
+    "forum": {
+      "eyebrow": "Among Us",
+      "title": "Among Us Community-Archiv",
+      "description": "Schreibgeschützter Bereich für Setup- und Produktfragen. Neue Beiträge und Antworten sind geschlossen.",
+      "exploreGuides": "Guides entdecken",
+      "postsAria": "Community-Beiträge",
+      "sortAria": "Beitragssortierung",
+      "sortPopular": "Beliebt",
+      "sortLatest": "Neueste",
+      "sortTop": "Meist diskutiert",
+      "filterAria": "Diskussionen nach Thema filtern",
+      "filterAll": "Alle Themen",
+      "resultsCount": "Guide-Diskussionen",
+      "voteAria": "Diskussions-Abstimmung",
+      "upvoteAria": "Diese Diskussion positiv bewerten",
+      "downvoteUnavailableAria": "Negative Bewertung nicht verfügbar",
+      "guideTeam": "{siteName} Guide-Team",
+      "guideBasedQa": "Guide-basierte Q&A",
+      "fromGuide": "Aus dem Guide:",
+      "comments": "Kommentare",
+      "closedThread": "Geschlossener Thread",
+      "closedBy": "Vom Archiv geschlossen",
+      "repliesClosed": "Antworten sind geschlossen",
+      "readDiscussion": "Diskussion lesen",
+      "empty": "Keine Diskussionen passen. Anderen Suchbegriff oder anderes Thema wählen.",
+      "emptyArchive": "Noch keine Diskussionen. Neue Threads erscheinen hier.",
+      "categoryGeneral": "Allgemein",
+      "categoryGuides": "Guides und Builds",
+      "categoryPatch": "Patch-Talk",
+      "categoryCommunity": "Community",
+      "categoryLabels": {
+        "Among Us Discussion": "Among Us-Diskussion",
+        "Gameplay Questions": "Gameplay-Fragen",
+        "Product Questions": "Produktfragen",
+        "Setup & Support": "Setup und Support",
+        "Game Updates": "Spiel-Updates",
+        "Features & Customization": "Funktionen und Anpassung",
+        "Account & PC Questions": "Konto- und PC-Fragen",
+        "PC Performance & Support": "PC-Leistung und Support"
+      },
+      "paginationAria": "Diskussionsseiten",
+      "pagePrevious": "Zurück",
+      "pageNext": "Weiter",
+      "sidebarTitle": "{siteName} Community",
+      "sidebarIntro": "Schreibgeschütztes Archiv. Threads bleiben zur Referenz online, Sie können keinen Thread starten oder antworten.",
+      "statsDiscussions": "Guide-Diskussionen",
+      "statsTopics": "Themen",
+      "exploreAllGuides": "Alle Guides entdecken",
+      "communitiesHeading": "Communities",
+      "browseRelated": "Verwandte Q&A durchsuchen",
+      "browseAllCommunities": "Alle Communities durchsuchen",
+      "guidelinesHeading": "Community-Richtlinien",
+      "guideline1": "Freundlich und konstruktiv bleiben",
+      "guideline2": "Beim Thema bleiben und Kontext liefern",
+      "guideline3": "Spoiler und sensible Inhalte markieren",
+      "readFullGuidelines": "Vollständige Richtlinien lesen",
+      "sidebarFoot": "Über uns · Richtlinien · Datenschutz · AGB"
+    },
+    "utilities": {
+      "title": "HWID Spoofer",
+      "description": "Hardware-Kennungen werden aktualisiert, wenn andere PCs Anmeldungen annehmen und dieser PC sie sofort ablehnt.",
+      "viewDetails": "Utility-Seite öffnen",
+      "includes": "In der Lizenz:",
+      "schemaName": "HWID Spoofer"
+    }
+  },
+  "ui": {
+    "skipLink": "Zum Hauptinhalt springen",
+    "browseCheatsNav": "Jetzt testen",
+    "browseCheatsNavMobile": "Produkt ansehen",
+    "homeAria": "Among Us Cheats",
+    "menuOpen": "Menü öffnen",
+    "themeLight": "Zum hellen Modus wechseln",
+    "languageSwitcherLabel": "Sprache",
+    "languageNames": {
+      "en": "English",
+      "es": "Español",
+      "de": "Deutsch",
+      "fr": "Français"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "eyebrow": "Boutique",
+  "title": "Produits",
+  "subtitle": "Among Us Cheats et trois utilitaires séparés. Consulte les fonctions et les exigences de chaque produit.",
+  "trust": [
+    "Windows 10 et 11",
+    "Cloud DMA obligatoire",
+    "Secure Boot doit être activé dans le micrologiciel."
+  ],
+  "featuredEyebrow": "Produit principal",
+  "from": "À partir de",
+  "priceLabel": "Prix",
+  "lifetime": "À vie",
+  "perMonth": "/ mois",
+  "utilitiesEyebrow": "Utilitaires",
+  "utilitiesTitle": "Plus d'outils que nous vendons",
+  "utilitiesDesc": "Chaque utilitaire est une licence séparée, avec sa page et son propre paiement.",
+  "chooserEyebrow": "Pas sûr ?",
+  "chooserTitle": "De quel produit ai-je besoin ?",
+  "chooserDesc": "Partez de la situation. Chaque ligne ouvre le produit qui correspond.",
+  "scenarios": [
+    {
+      "slug": "elite",
+      "need": "Je recherche Player, Vent, Task et Body pour Among Us.",
+      "answer": "{cheatProduct}"
+    },
+    {
+      "slug": "hwid-spoofer",
+      "need": "Un nouveau compte se connecte sur d'autres PC et échoue tout de suite sur celui-ci.",
+      "answer": "HWID Spoofer"
+    },
+    {
+      "slug": "cloud-dma",
+      "need": "Je veux installer Cloud DMA sur un PC Windows.",
+      "answer": "Cloud DMA"
+    },
+    {
+      "slug": "skin-changer",
+      "need": "Je veux des finitions premium à l'écran sans payer chaque cosmétique.",
+      "answer": "Skin Changer"
+    }
+  ],
+  "compareEyebrow": "Comparer",
+  "compareTitle": "Comparez les produits côte à côte",
+  "compareDesc": "Comparez les fonctionnalités, la livraison et les prérequis. Les détails sont sur chaque page.",
+  "compareRows": [
+    {
+      "label": "Idéal pour",
+      "values": {
+        "elite": "Player, Vent, Task, Body et superposition protégée",
+        "hwid-spoofer": "Un PC bloqué au niveau matériel",
+        "skin-changer": "Aperçus cosmétiques sur ce client",
+        "cloud-dma": "Infrastructure pour un PC"
+      }
+    },
+    {
+      "label": "Livraison",
+      "values": {
+        "elite": "Utilise le guide de ta commande. Confirme la version du jeu et vérifie la capture avant une session.",
+        "hwid-spoofer": "Tout de suite, via le portail",
+        "skin-changer": "Livraison portail, immédiate",
+        "cloud-dma": "Installation guidée de Hyper-V"
+      }
+    },
+    {
+      "label": "Windows",
+      "values": {
+        "elite": "Windows 10 / 11",
+        "hwid-spoofer": "10 / 11, 64 bits, administrateur",
+        "skin-changer": "10 / 11, 64 bits",
+        "cloud-dma": "10 / 11, 64 bits"
+      }
+    },
+    {
+      "label": "Paramètres de sécurité",
+      "values": {
+        "elite": "HVCI doit être activé. Isolation du noyau doit être activée. TPM doit être activé dans le micrologiciel. Secure Boot doit être activé dans le micrologiciel.",
+        "hwid-spoofer": "HVCI, TPM, Secure Boot activés",
+        "skin-changer": "HVCI, TPM, Secure Boot activés",
+        "cloud-dma": "Hyper-V et virtualisation du processeur requis"
+      }
+    }
+  ],
+  "ctaTitle": "Vous hésitez encore ?",
+  "ctaDesc": "Dites au support l'objectif ou l'erreur. Ils nommeront le produit avant le paiement.",
+  "ctaSupport": "Demander au support",
+  "menuHeading": "Produits",
+  "menuViewAll": "Comparer tous les produits",
+  "menuTaglines": {
+    "elite": "Player, Vent, Task, Body et superposition",
+    "hwid-spoofer": "Passage identifiants disque, MAC et GPU",
+    "skin-changer": "Skins, tenues et couteaux à l'écran",
+    "cloud-dma": "Installation guidée de Hyper-V"
+  }
+}

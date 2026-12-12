@@ -1,0 +1,54 @@
+{
+  "/": {
+    "title": "Among Us Cheats | Player, Vent, Task y Body",
+    "description": "Among Us Cheats para Windows 10 y 11 con Player, Vent, Task, Body y una superposición protegida frente a la captura. Cloud DMA es obligatorio."
+  },
+  "/cheats/": {
+    "title": "Among Us Cheats | Funciones y requisitos",
+    "description": "Player, Vent, Task y Body con una superposición protegida. Windows 10 y 11 son compatibles. Cloud DMA es obligatorio, con HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados."
+  },
+  "/hwid-spoofer/": {
+    "title": "HWID Spoofer | Windows 10 & 11",
+    "description": "Tras una marca de hardware, esta licencia reescribe seriales de disco. También reescribe direcciones MAC, IDs de GPU y huellas relacionadas. La limpieza de rastros está en la misma licencia."
+  },
+  "/products/": {
+    "title": "Among Us Cheats | Productos y utilidades",
+    "description": "Among Us Cheats y tres utilidades independientes. Revisa las funciones y los requisitos de cada producto."
+  },
+  "/skin-changer/": {
+    "title": "Skin Changer | Windows 10 & 11",
+    "description": "Un cliente pequeño pinta skins premium de armas en tu pantalla. Incluye atuendos y variantes de cuchillo, en los títulos principales que lista."
+  },
+  "/blog/": {
+    "title": "Among Us Cheats | Guías de instalación",
+    "description": "Consulta los requisitos de seguridad, las dependencias y la captura de la superposición."
+  },
+  "/forum/": {
+    "title": "Among Us Cheats | Foro de solo lectura",
+    "description": "Espacio de solo lectura para consultas de instalación y producto. No se admiten nuevas publicaciones ni respuestas."
+  },
+  "/faq/": {
+    "title": "Among Us Cheats | Preguntas frecuentes",
+    "description": "Respuestas sobre Player, Vent, Task, Body, la superposición, Cloud DMA y los ajustes de Windows."
+  },
+  "/terms/": {
+    "title": "Términos y condiciones",
+    "description": "Las condiciones de licencia, entrega y reembolso se muestran en el pago externo. Revísalas antes de comprar y consulta a soporte sobre tu pedido."
+  },
+  "/privacy/": {
+    "title": "Política de privacidad | Analítica, cookies y tickets",
+    "description": "Qué recopila {siteDomain} en analítica, qué cookies usa y cuánto conserva el correo de un ticket de soporte."
+  },
+  "/about/": {
+    "title": "Among Us Cheats | Sobre la tienda",
+    "description": "Among Us Cheats y tres utilidades independientes. Revisa las funciones y los requisitos de cada producto."
+  },
+  "/support/": {
+    "title": "Soporte | Cargador, pedidos y ayuda de configuración",
+    "description": "Abre un ticket para problemas de pedido o instalación, consulta las guías y encuentra respuestas sobre pagos y acceso a la cuenta."
+  },
+  "/cloud-dma/": {
+    "title": "Cloud DMA en un PC con Windows",
+    "description": "Cloud DMA puede requerir GREENWARD, Static Server y AWS como compras separadas. Consulta los requisitos y el precio vigente al pagar."
+  }
+}
